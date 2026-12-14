@@ -68,7 +68,7 @@ Scalable Flutter architectures
 Local AI & agent workflows
 🌍 Portfolio
 
-🔗 [https://johnpaultapuyo.wixsite.com/bluesclue](https://johntaps.vercel.app/)
+🔗 https://johntaps.vercel.app/
 
 🤝 Let's Connect
 📧 johnpaultapuyo@gmail.com
